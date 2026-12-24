@@ -138,7 +138,7 @@ productList.addEventListener("click", (e) => {
     void productField.offsetWidth;
     productField.classList.add("flash");
 
-    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    document.getElementById("contact-container").scrollIntoView({ behavior: "smooth" });
     setTimeout(() => {
         document.getElementById("details").focus({ preventScroll: true });
     }, 600);
@@ -186,3 +186,5 @@ setInterval(() => {
     showtestimonial(testimonialCount);
 
 }, 3000);
+
+document.getElementById("year").textContent = new Date().getFullYear();

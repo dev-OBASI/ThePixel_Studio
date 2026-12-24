@@ -136,7 +136,7 @@ section[class] {
     border: 2PX solid #E5E7EB;
     border-radius: 5px;
     cursor: pointer;
-    transition: transform .2s background .2s;
+    transition: transform .2s, background .2s;
 }
 
 .btn-primary a{
@@ -276,7 +276,7 @@ section[class] {
     border-radius: 20px;
     padding: 20px;
     background-color: rgb(0, 0, 0, 0.0);
-    box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
 .box-img, .box-img1, .box-img2 {
@@ -284,7 +284,7 @@ section[class] {
     width: auto;
     height: auto;
     border-radius: 20px;
-    box-shadow: 0px 4px 8px rgb(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
     position: relative;
     border: 1px solid #f2f2f2;
 }
@@ -357,7 +357,7 @@ section[class] {
     width: 500px;
     aspect-ratio: 5/5;
     border-radius: 20px;
-    box-shadow: 0px 4px 8px 24px 0.1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .stats{
@@ -388,10 +388,10 @@ section[class] {
 } */
 
 .marquee-container{
-    text-align: center;
     margin: 2rem;
     overflow: hidden;
-    white-space: nowrap;
+    white-space: wrap;
+    text-align: center;
     background: linear-gradient(90deg, transparent, rgba(255,255,255,.1), transparent);
     padding: .75rem 0;
 }
@@ -481,7 +481,7 @@ section[class] {
     width: 500px;
     height: 500px;
     border-radius: 20px;
-    box-shadow: 0px 4px 8px 24px 0.1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 
@@ -602,12 +602,12 @@ section[class] {
 
 .accent{
     color: #8A998D;
-    font: .75rem;
+    font-size: 3rem;
 }
 
 .header p{
     color: var(--muted-sage-grey);
-    font: .88rem;
+    font-size: 1.25rem;
     font-family: var(--font-display);
 }
 
@@ -622,6 +622,13 @@ section[class] {
     border: 2px solid var(--border);
     border-radius: 50%;
     place-items: center;
+}
+
+.circle a{
+    text-decoration: none;
+    color: var(--primary-dark);
+    font-size: 1.5rem;
+    font-weight: 500;
 }
 
 .service-container{
@@ -695,15 +702,15 @@ section[class] {
 }
 
 .btn-filter:hover{
-    background-color: #2563EB;
+    background-color: var(--primary-dark);
     color: #fff;
-    border: 2px solid #1D4ED8;
+    border: 2px solid var(--border);
 }
 
 .btn-filter.active{
-    background-color: #2563EB;
+    background-color: var(--primary-dark);
     color: #fff;
-    border: 2px solid #1D4ED8;
+    border: 2px solid var(--border);
 }
 
 #product-list {
@@ -750,8 +757,7 @@ section[class] {
   padding: 8px 16px;
   border: none;
   border-radius: 6px;
-  background: #2563EB;
-  color: #fff;
+  background: var(--soft-green);
   cursor: pointer;
 }
 
@@ -976,7 +982,7 @@ form[name="quote"] button[type="submit"] {
   font: inherit;
   font-weight: 600;
   color: #fff;
-  background: var(--primary);
+  background: var(--primary-dark);
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -984,7 +990,7 @@ form[name="quote"] button[type="submit"] {
 }
 
 form[name="quote"] button[type="submit"]:hover {
-  background: var(--primary-dark);
+  background: #313131;
 }
 
 form[name="quote"] button[type="submit"]:active {
@@ -1031,6 +1037,65 @@ footer{
     height: 2px;
     background-color: var(--muted-sage-grey);
 }
+
+
+.thank-you-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: #f7f9fc;
+}
+
+.thank-you-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 3rem 2rem;
+    text-align: center;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+}
+
+.success-icon {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 2rem;
+}
+
+.thank-you-card h1 {
+    color: #171c19;
+    margin-bottom: 1rem;
+}
+
+.thank-you-card p {
+    color: #6b7280;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.thank-you-card .btn-primary {
+    display: inline-block;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+}
+
+.thank-you-card small {
+    display: block;
+    margin-top: 2rem;
+    color: #6b7280;
+}
+
 
 
 @media (max-width: 900px) {
